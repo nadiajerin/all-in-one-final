@@ -12,9 +12,9 @@ export default function Navbar() {
     const { user } = value;
     const router = useRouter();
 
-    // if (!user) {
-    //     return router.push('/login')
-    // }
+    if (!user) {
+        return router.push('/login')
+    }
 
     const [isOpen, setIsOpen] = useState(false);
     const pathName = usePathname();
@@ -39,4 +39,5 @@ export default function Navbar() {
         </nav>
     );
 }
+
 
